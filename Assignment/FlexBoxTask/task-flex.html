@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Layout Task</title>
+    <style>
+      /* Reset default margins */
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* Header with flexbox */
+      .header {
+        display: flex;
+        justify-content: space-between; /* Navbar left, Logo right */
+        align-items: center;
+        background-color: #333;
+        color: white;
+        padding: 15px 20px;
+      }
+
+      /* Navbar links */
+      .navbar {
+        display: flex;
+        gap: 15px;
+      }
+
+      .navbar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .navbar a:hover {
+        text-decoration: underline;
+      }
+
+      /* Logo */
+      .logo {
+        font-size: 20px;
+        font-weight: bold;
+        color: #ffcc00;
+      }
+
+      /* Main section */
+      .main {
+        text-align: center;
+        display: flex;
+        justify-content: space-between;
+        padding: 50px;
+      }
+
+      .main h1 {
+        font-size: 40px;
+        color: #333;
+      }
+
+      /* Footer */
+      .footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <div class="header">
+      <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="logo">
+        <img src="../images/colored-logo.png" alt="" width="100px" />
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <div>
+        <h1>Welcome to Future - Saylani SMIT Sukkur</h1>
+        <img src="../images/saylani.png" alt="" width="250px" />
+      </div>
+
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/hM4uSmTUVug?si=Gw6nuvRIUGUszENX"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      © 2025 Saylani Welfare SMIT Sukkur | All Rights Reserved
+    </div>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Taj Restaurant - Booking</title>
+</head>
+<body>
+
+<h1> 🍽️ Welcome to Taj Restaurant 🍽️ </h1>
+
+<p>Where taste meets tradition and every meal tells a story!</p>
+<hr>
+<br>
+    <nav><a href="Index.html">🏠 Home</a> |
+    <a href="Bookiing.html">📑 Booking</a> |
+    <a href="Aboutus.html">ℹ️ About Us</a>
+</nav>
+<br>
+<hr>
+
+<h2>📅 Book Your Table</h2>
+
+<form>
+  <h3>👤 Customer Information</h3>
+  <div>
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your name">
+  </div><br>
+  <div>
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" placeholder="example@gmail.com">
+  </div>
+  <br>
+  <div>
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="+92-300-1234567">
+  </div>
+<br>
+<br>
+  <h3>📅 Booking Details</h3>
+  <p><b>Booking Type:</b>
+  </p>
+  <input type="radio" id="table_reservation" name="booking_type" value="Table Reservation">
+  <label for="table_reservation">Table Reservation</label><br>
+  
+  <input type="radio" id="takeaway" name="booking_type" value="Takeaway Order">
+  <label for="takeaway">Takeaway Order</label><br>
+  
+  <input type="radio" id="party" name="booking_type" value="Party / Event Booking">
+  <label for="party">Party / Event Booking</label><br>
+  
+  <p>
+    <label for="date_time">Date and time:</label>
+    <input type="datetime-local" id="date_time" name="date_time">
+  </p>
+
+  <p>
+    <label for="guests">Number of Guests:</label>
+    <input type="number" id="guests" name="guests" min="1" value="2">
+  </p>
+
+  <h3>🍴 Food Preferences</h3>
+  <p>
+    <label for="cuisine">Select Cuisine:</label>
+    <select id="cuisine" name="cuisine">
+      <option value="food-type"> ~~ Select Cuisine ~~</option>
+      <option value="sindhi">Sindhi Traditional</option>
+      <option value="pakistani">Pakistani</option>
+      <option value="chinese">Chinese</option>
+      <option value="fastfood">Fast Food</option>
+    </select>
+  </p>
+  <p>
+    <b>Special Dishes (multiple selection allowed):</b>
+    </p>
+  <input type="checkbox" id="biryani" name="dish" value="Sindhi Biryani">
+  <label for="biryani">Sindhi Biryani</label><br>
+  <input type="checkbox" id="karahi" name="dish" value="Sindhi Karahi">
+  <label for="karahi">Sindhi Karahi</label><br>
+  <input type="checkbox" id="dalpakwan" name="dish" value="Dal Pakwan">
+  <label for="dalpakwan">Dal Pakwan</label><br>
+  <input type="checkbox" id="kokhi" name="dish" value="Sindhi Koki">
+  <label for="kokhi">Sindhi Koki</label><br>
+  <input type="checkbox" id="bhagat" name="dish" value="Bhagat Gosht">
+  <label for="bhagat">Bhagat Gosht</label><br>
+
+  <h3>📝 Special Requests</h3>
+  <p>
+    <label for="requests">Write any special instructions:</label><br>
+    <textarea id="requests" name="requests" rows="4" cols="50" placeholder="e.g. vegetarian food, less spicy, birthday decoration"></textarea>
+  </p>
+
+  <h3>💳 Payment Method</h3>
+  <input type="radio" id="cash" name="payment_method" value="Cash on Arrival">
+  <label for="cash">Cash on Arrival</label><br>
+  <input type="radio" id="credit" name="payment_method" value="Credit/Debit Card">
+  <label for="credit">Credit/Debit Card</label><br>
+  <input type="radio" id="online" name="payment_method" value="Online Payment">
+  <label for="online">Online Payment</label><br>
+  <br>
+
+  <input type="submit" value="Confirm Booking ✅" >
+  <input type="reset" value="❌ Clear Form">
+</form>
+
+<hr>
+
+<p>All Rights are reserved by Taj Restaurant. This site is developed by  <a href="a">Khadija</a></p>
+
+</body>
+</html>
